@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/20261023_HolaMundo.iml" filepath="$PROJECT_DIR$/20261023_HolaMundo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aplicacion/Aplicacion.iml" filepath="$PROJECT_DIR$/Aplicacion/Aplicacion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dominio/Dominio.iml" filepath="$PROJECT_DIR$/Dominio/Dominio.iml" />
     </modules>
   </component>
 </project>
