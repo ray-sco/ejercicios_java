@@ -52,9 +52,9 @@ public class CuotaGimnasio {
         }
 
         cantidadMeses = switch (plan) {
-            case 'M' -> 1;
-            case 'T' -> 3;
-            default -> 12;
+            case 'M' -> PLAN_MENSUAL;
+            case 'T' -> PLAN_TRIMESTRAL;
+            default -> PLAN_ANUAL;
         };
 
         importe = cantidadMeses * cuota;
@@ -65,11 +65,11 @@ public class CuotaGimnasio {
         total = importe - descuento;
 
         System.out.printf("Cuota de: %s (plan %s)%n", nombreSocio, plan);
-        System.out.printf("Cuota mensual:8.2f €%n", cuota);
-        System.out.printf("Meses:%d%n", cantidadMeses);
-        System.out.printf("Importe:8.2f €%n", importe);
-        System.out.printf("Descuento:8.2f €%n", descuento);
-        System.out.printf("TOTAL:8.2f €%n", total);
+        System.out.printf("%-16s%8d %n", "Cuota mensual:", cuota);
+        System.out.printf("%-16s%8d%n", "Meses:", cantidadMeses);
+        System.out.printf("%-16s%8d €%n", "Importe:", importe);
+        System.out.printf("%-16s%8.2f €%n", "Descuento:", descuento);
+        System.out.printf("%-16s%8.2f €%n", "TOTAL:", total);
 
     }
 
