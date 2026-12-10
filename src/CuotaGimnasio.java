@@ -65,7 +65,7 @@ public class CuotaGimnasio {
         total = importe - descuento;
 
         System.out.printf("Cuota de: %s (plan %s)%n", nombreSocio, plan);
-        System.out.printf("%-16s%8d %n", "Cuota mensual:", cuota);
+        System.out.printf("%-16s%8d%n", "Cuota mensual:", cuota);
         System.out.printf("%-16s%8d%n", "Meses:", cantidadMeses);
         System.out.printf("%-16s%8d €%n", "Importe:", importe);
         System.out.printf("%-16s%8.2f €%n", "Descuento:", descuento);
