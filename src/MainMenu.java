@@ -8,7 +8,7 @@ import java.util.Scanner;
  * Este Algoritmo calcula el precio de un envío de paquetería e imprime su ticket.
  */
 
-public class Paqueteria {
+public class MainMenu {
 
     public static void main(String[] args) {
 
